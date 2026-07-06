@@ -130,6 +130,16 @@ See [`docs/governance.md`](docs/governance.md).
 
 ---
 
+## Acceptance Criteria
+
+40+ pre-committed quantitative thresholds across 17 sections: statistical validity, return metrics, risk metrics, gap risk, alpha, temporal stability, transaction cost sensitivity, regime stability, model-level requirements, robustness under perturbation, paper trading gates, and the authorization decision framework.
+
+Pre-committed means written before the backtest was run. The §18 amendment log records every change, with the original value preserved.
+
+See [`ACCEPTANCE_CRITERIA.md`](ACCEPTANCE_CRITERIA.md).
+
+---
+
 ## Repository Structure (Private)
 
 ```
